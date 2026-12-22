@@ -4,8 +4,8 @@ export default defineConfig({
   title: 'Learn With Me',
   description: 'Clear, practical articles for curious learners.',
   cleanUrls: true,
-  // GitHub Pages serves this project repository under /Learn_With_Me/.
-  base: '/Learn_With_Me/',
+  // The custom domain serves the site from the root path.
+  base: '/',
   themeConfig: {
     siteTitle: 'Learn With Me',
     nav: [
