@@ -31,6 +31,14 @@ export default defineConfig({
         items: [
           { text: 'Caching Basics', link: '/system-design/caching-basics' }
         ]
+      },
+      {
+        text: 'General Tech Learnings',
+        collapsed: false,
+        items: [
+          { text: 'How I Made My Website Live', link: '/general-tech-learnings/making-my-website-live' },
+          { text: 'Buying a Domain and Choosing Hosting', link: '/general-tech-learnings/domain-and-hosting-guide' }
+        ]
       }
     ],
     socialLinks: [
