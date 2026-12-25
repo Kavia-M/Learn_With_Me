@@ -20,25 +20,25 @@ export default defineConfig({
         text: 'Java',
         collapsed: false,
         items: [
-          { text: 'Streams: A First Guide', link: '/java/streams-guide' },
-          { text: 'Bitwise and Logical Operators', link: '/java/bitwise-vs-logical' },
-          { text: 'Hashing: equals() and hashCode()', link: '/java/Hashing' }
+          { text: 'Java Streams', link: '/java/streams-guide' },
+          { text: 'Bitwise vs Logical', link: '/java/bitwise-vs-logical' },
+          { text: 'Hashing', link: '/java/Hashing' }
         ]
       },
       {
         text: 'System Design',
         collapsed: true,
         items: [
-          { text: 'Caching Basics', link: '/system-design/caching-basics' }
+          { text: 'Caching', link: '/system-design/caching-basics' }
         ]
       },
       {
-        text: 'General Tech Learnings',
+        text: 'General Tech',
         collapsed: false,
         items: [
-          { text: 'How I Made My Website Live', link: '/general-tech-learnings/making-my-website-live' },
-          { text: 'Buying a Domain and Choosing Hosting', link: '/general-tech-learnings/domain-and-hosting-guide' },
-          { text: 'Tablet vs Laptop: Can a Tablet Get You Through a Full College Day?', link: '/general-tech-learnings/tablet-vs-laptop' }
+          { text: 'Website Launch', link: '/general-tech-learnings/making-my-website-live' },
+          { text: 'Domain & Hosting', link: '/general-tech-learnings/domain-and-hosting-guide' },
+          { text: 'Tablet vs Laptop', link: '/general-tech-learnings/tablet-vs-laptop' }
         ]
       }
     ],
