@@ -37,7 +37,8 @@ export default defineConfig({
         collapsed: false,
         items: [
           { text: 'How I Made My Website Live', link: '/general-tech-learnings/making-my-website-live' },
-          { text: 'Buying a Domain and Choosing Hosting', link: '/general-tech-learnings/domain-and-hosting-guide' }
+          { text: 'Buying a Domain and Choosing Hosting', link: '/general-tech-learnings/domain-and-hosting-guide' },
+          { text: 'Tablet vs Laptop: Can a Tablet Get You Through a Full College Day?', link: '/general-tech-learnings/tablet-vs-laptop' }
         ]
       }
     ],
