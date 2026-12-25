@@ -1,5 +1,7 @@
 # Tablet vs Laptop: Can a Tablet Get You Through a Full College Day?
 
+![Santa holds a laptop in one hand and a tablet in the other, deciding which gift to leave under the Christmas tree.](./santa-tablet-vs-laptop.png)
+
 My sister has a laptop with a touchscreen and a pen. It works well, but it's heavy enough that she thinks twice about taking it to college. She told me that many of her classmates bring tablets and refer to PowerPoint slides during class. A tablet also feels less technical to her. Her previous laptop often gave her trouble, and having a newer one hasn't made carrying it any easier.
 
 I started looking at tablets with detachable keyboards, USB-C video output, and their own mobile internet connection. That turned a simple shopping question into a better one: **What would a tablet have to do for my sister to feel comfortable leaving her laptop at home?** The answer changes depending on whether she has to read the slides, finish them with a classmate, or present them on a projector that afternoon.
