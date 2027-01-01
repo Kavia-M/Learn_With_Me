@@ -38,7 +38,8 @@ export default defineConfig({
         items: [
           { text: 'Website Launch', link: '/general-tech-learnings/making-my-website-live' },
           { text: 'Domain & Hosting', link: '/general-tech-learnings/domain-and-hosting-guide' },
-          { text: 'Tablet vs Laptop', link: '/general-tech-learnings/tablet-vs-laptop' }
+          { text: 'Tablet vs Laptop', link: '/general-tech-learnings/tablet-vs-laptop' },
+          { text: 'Chromebook vs Laptop', link: '/general-tech-learnings/chromebook-vs-laptop' }
         ]
       }
     ],
