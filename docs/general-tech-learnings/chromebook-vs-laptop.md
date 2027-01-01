@@ -1,5 +1,7 @@
 # Chromebook vs Windows Laptop: Which Should You Buy for Work?
 
+![A Windows laptop sits on the first 2 in 2027 and a Chromebook sits on the second 2, with fireworks in the background.](./chromebook-vs-laptop-2027.png)
+
 Happy New Year! I started looking for a new work laptop when my old gaming laptop had trouble connecting to an external monitor. My mother suggested either buying something lighter to travel with or leaving a second laptop at our place back home. I nearly talked myself into an ₹80,000 ultralight before realising that a laptop that stays on a desk can weigh whatever it likes.
 
 Then I thought about how I work. My office already uses ChromeOS and remote desktops. Could a Chromebook do everything I need at home too? If you're comparing the two for a New Year upgrade, you can answer that question by looking at the apps you use, where they run, and what you need when the internet drops.
